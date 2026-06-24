@@ -1,0 +1,30 @@
+[project]
+name = "ppt-mcp"
+version = "0.1.0"
+description = "Cross-platform Model Context Protocol server for Microsoft PowerPoint automation"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "mcp>=1.14.0",
+    "python-pptx>=1.0.2",
+    "Pillow>=10.4.0",
+]
+
+[project.optional-dependencies]
+windows = [
+    "pywin32>=311",
+    "matplotlib>=3.7.0",
+    "numpy>=1.24.0",
+    "python-docx>=1.2.0",
+]
+
+[project.scripts]
+ppt-mcp = "ppt_mcp.server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["ppt_mcp"]

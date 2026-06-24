@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "ppt-mcp": {
+      "command": "python3",
+      "args": ["-m", "ppt_mcp"],
+      "cwd": "/Users/xintian/Desktop/PPT-MCP"
+    }
+  }
+}
